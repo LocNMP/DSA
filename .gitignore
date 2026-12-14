@@ -39,3 +39,8 @@ bin/
 # Bỏ comment nếu bạn chỉ muốn giữ code chứ không push file test:
 input.txt
 output.txt
+
+*.exe
+*.dSYM/
+main
+build/
